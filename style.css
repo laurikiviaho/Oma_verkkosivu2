@@ -1,0 +1,122 @@
+/* Värit: vaihda näitä, niin koko sivun ilme muuttuu */
+:root {
+  --tausta: #f6f5fa;
+  --teksti: #1e1b2e;
+  --tumma: #26213f;
+  --korostus: #7a5cff;
+  --vaalea-teksti: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--teksti);
+  background-color: var(--tausta);
+}
+
+/* Yläosa */
+.ylaosa {
+  background-color: var(--tumma);
+  color: var(--vaalea-teksti);
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.ylaosa h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2.6rem;
+}
+
+.ylaosa p {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+/* Valikko */
+.valikko {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+  padding: 1rem;
+  background-color: var(--korostus);
+}
+
+.valikko a {
+  color: var(--vaalea-teksti);
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+}
+
+.valikko a:hover,
+.valikko a:focus {
+  text-decoration: underline;
+}
+
+/* Sisältö */
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem;
+}
+
+section {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid #d9d5ea;
+}
+
+h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--tumma);
+  margin-top: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-top: 1rem;
+}
+
+.kuvateksti {
+  font-size: 0.9rem;
+  font-style: italic;
+  margin-top: 0.4rem;
+}
+
+.lahdelista li {
+  margin-bottom: 0.4rem;
+  font-size: 1rem;
+}
+
+/* Alaosa */
+footer {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  background-color: var(--tumma);
+  color: var(--vaalea-teksti);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9rem;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* Pienet näytöt */
+@media (max-width: 600px) {
+  .ylaosa h1 {
+    font-size: 2rem;
+  }
+  body {
+    font-size: 1rem;
+  }
+}
